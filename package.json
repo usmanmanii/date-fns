@@ -7422,6 +7422,8 @@
     }
   },
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "test": "vitest run",
     "lint": "oxlint --type-aware",
     "types": "tsc --build --pretty",
